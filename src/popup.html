@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>@ Email Filler</h1>
+
+    <section>
+      <label for="domain">Your mail domain</label>
+      <input type="text" id="domain" placeholder="mydomain.com" spellcheck="false" autocomplete="off">
+      <p class="hint">All patterns generate addresses ending in @<span id="domain-preview">…</span></p>
+    </section>
+
+    <section>
+      <label>Patterns</label>
+      <div id="patterns"></div>
+    </section>
+
+    <section>
+      <label>Custom emails</label>
+      <p class="hint">Static emails shown on every site (e.g. personal, work)</p>
+      <div id="custom-list"></div>
+      <div class="custom-add-form">
+        <div class="custom-add-row">
+          <input type="text" id="custom-email" placeholder="me@gmail.com" class="custom-input custom-input-email" spellcheck="false">
+        </div>
+        <div class="custom-add-row">
+          <input type="text" id="custom-label" placeholder="Label (optional)" class="custom-input custom-input-label" spellcheck="false">
+          <button id="custom-add" class="btn-add" title="Add">+</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <label>Preview</label>
+      <p class="hint">How suggestions look on <b>example.com</b></p>
+      <div id="preview"></div>
+    </section>
+
+    <div id="saved" class="saved">Saved</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
